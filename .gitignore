@@ -1,8 +1,48 @@
+# === Point clouds & maps (large, regenerable) ===
 *.ply
 *.pcd
+
+# === Recordings (large, regenerable) ===
 recording*/
-slam_output/
+**/frame_*.npz
+
+# === Benchmark & SLAM outputs ===
 benchmark_*/
+slam_output/
+snapshot_*.png
+
+# === Python ===
 __pycache__/
 *.pyc
-snapshot_*.png
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === Virtual environments ===
+slam_venv/
+oak-env/
+venv/
+.venv/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# === IDE ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === DepthAI crash dumps ===
+.cache/depthai/
+crashdumps/
+crash_dump.json
+
+# === Temp files ===
+/tmp/
+test_minimal.py

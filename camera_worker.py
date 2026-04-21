@@ -1,7 +1,6 @@
 """
 Camera worker — runs in a separate thread.
-This file is imported ONLY inside the camera thread to avoid
-depthai signal handler conflicts with PyQt5.
+depthai is imported in the main thread (slam_gui.py) before this is called.
 """
 
 import time
