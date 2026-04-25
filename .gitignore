@@ -1,0 +1,8 @@
+*.ply
+*.pcd
+recording*/
+slam_output/
+benchmark_*/
+__pycache__/
+*.pyc
+snapshot_*.png
